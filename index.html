@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flappy Bird (Vanilla JS)</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <canvas id="game" width="400" height="600" aria-label="Flappy Bird game canvas" role="img"></canvas>
+      <div class="hud">
+        <div class="score" id="score">0</div>
+        <div class="best" id="best">BEST 0</div>
+        <div class="help" id="help">SPACE/CLICK to flap • P to pause</div>
+      </div>
+      <div class="overlay" id="overlay">
+        <div class="title">Flappy Bird</div>
+        <div class="subtitle">Press SPACE or CLICK to start</div>
+        <button id="startBtn" class="btn">Start</button>
+      </div>
+      <div class="overlay hidden" id="gameover">
+        <div class="title">Game Over</div>
+        <div class="subtitle" id="finalScore">Score: 0</div>
+        <div class="subtitle" id="finalBest">Best: 0</div>
+        <button id="retryBtn" class="btn">Retry</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+  </html>
+
